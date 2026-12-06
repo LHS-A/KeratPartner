@@ -1,0 +1,3 @@
+patient_id,split
+example_patient_01,train
+example_patient_02,validation

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keratpartner"
+version = "0.1.0"
+description = "Morphology-grounded corneal vision-language research implementation"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.7.1", "numpy>=2.0", "scipy>=1.14", "scikit-learn>=1.6", "scikit-image>=0.25", "Pillow>=10", "transformers>=4.56"]
+
+[tool.setuptools.packages.find]
+include = ["keratpartner*"]

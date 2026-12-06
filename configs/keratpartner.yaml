@@ -1,0 +1,49 @@
+paper:
+  image_size: 384
+  patch_size: 16
+  vision_dim: 768
+  image_count: 460309
+  patient_count: 33546
+vision:
+  official_repo: /path/to/licensed/dinov3
+  checkpoint: /path/to/official/dinov3_vitb16.pth
+  epochs: 50
+  effective_batch_size: 256
+  peak_lr: 0.00001
+text:
+  model: microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext
+  knowledge_jsonl: /path/to/expert_reviewed_concepts.jsonl
+  epochs: 20
+  batch_size: 128
+  peak_lr: 0.00002
+  temperature: 0.07
+global_morphology:
+  lower_quantile: 0.05
+  upper_quantile: 0.95
+  teacher_labeled_images: 5158
+local_pathology:
+  healthy_reference_images: 33588
+  healthy_reference_patients: 6678
+  clusters: 12
+  expert_regions_per_cluster: 30
+  anomaly_quantile: 0.95
+  minimum_annotated_patients: 3
+  agreement: 0.80
+  similarity: 0.85
+alignment:
+  effective_batch_size: 64
+  global_pairs_per_batch: 32
+  local_pairs_per_batch: 32
+  temperature: 0.07
+  stage1_epochs: 5
+  stage1_projection_lr: 0.0001
+  stage2_epochs: 20
+  stage2_visual_lr: 0.00001
+  stage2_projection_lr: 0.0001
+downstream:
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+  folds: 5
+  bootstrap_iterations: 10000
+  permutation_iterations: 10000

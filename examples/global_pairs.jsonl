@@ -1,0 +1,1 @@
+{"image_id":"sample_001","patient_id":"example_patient_01","biomarker":"CNFL","measurement":18.7,"states":["reduced","within-reference","elevated"],"weights":[0.0,0.8,0.2],"example_only":true}

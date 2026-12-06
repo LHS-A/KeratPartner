@@ -1,0 +1,3 @@
+image_id,patient_id,image_path,split,device,field_um,nerve_mask_path,cell_instance_path
+sample_001,example_patient_01,examples/sample_001.png,train,HRT-III-RCM,400,examples/nerve_001.png,examples/cells_001.png
+sample_002,example_patient_02,examples/sample_002.png,validation,ConfoScan-4,400,,

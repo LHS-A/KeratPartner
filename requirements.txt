@@ -1,0 +1,11 @@
+torch>=2.7.1
+torchvision>=0.22
+transformers>=4.56
+numpy>=2.0
+scipy>=1.14
+scikit-learn>=1.6
+scikit-image>=0.25
+Pillow>=10
+PyYAML>=6
+pytest>=8
+spacy>=3.8

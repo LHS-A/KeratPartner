@@ -1,0 +1,1 @@
+{"region_id":"illustrative_region_01","image_id":"sample_001","patient_id":"example_patient_01","cluster":0,"attribute":"Bulbous nerve termination","box_xyxy":[32,48,96,112],"token_indices":[74,75,98,99],"states":["non-visible","visible"],"weights":[0.0,1.0],"source":"direct","example_only":true}

@@ -1,0 +1,2 @@
+patient_id,diagnosis,TBUT,CFS,SIT,OSDI,HbA1c,TBUT_month1,CFS_month1,SIT_month1,OSDI_month1,PDE_month6
+example_patient_01,HC,10.0,2,15,12,5.8,12,1,17,10,0
